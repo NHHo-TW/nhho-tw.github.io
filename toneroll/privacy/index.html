@@ -48,11 +48,11 @@
 <li>收藏的相機，以及「最近用過」的相機。</li>
 <li>已經看過哪些操作提示。</li>
 <li>「輔助網格」、「水平儀」和「音量鍵拍照」的開關設定。</li>
-<li>「記住上次的相機和比例」的開關設定；開啟時，還有相機畫面最後用的相機和照片比例（從 1.0.8 版起）。這些不會備份。開關設定和記住的內容不會傳送，App 回到記住的相機時也不會另外傳送使用統計；如果你分享使用統計，之後存下照片等操作仍會依第 4 節傳送當時用的相機和形狀。</li>
-<li>你對「分享使用統計」的選擇，以及最近三組統計代碼（見第 4 節）。從 1.0.8 版起，你回答使用統計的通知時（第一次開啟 App 時，或在「設定 › 隱私」開啟分享時），也會記下那份通知的語言（中文或英文）；關閉分享時會刪除。</li>
+<li>「記住上次的相機和比例」的開關設定；開啟時，還有相機畫面最後用的相機和照片比例（從 1.0.8 版起）。這些不會備份。開關設定和記住的內容不會傳送，App 回到記住的相機時也不會另外傳送使用統計；如果你分享使用統計，存下照片時仍會依第 4 節傳送當時用的相機和形狀。</li>
+<li>你對「分享使用統計」的選擇，以及最近三組統計代碼（見第 4 節）。從 1.0.8 版起，你回答使用統計的通知時（第一次開啟 App 時的通知，或在「設定 › 隱私」打開分享時出現的通知），不論選哪一個答案，也會記下那份通知的語言（中文或英文）；沒有回答就關掉通知，不會改變原本的紀錄；關閉已開啟的分享時，會刪除這個語言。</li>
 </ul>
 <p>如果你分享使用統計，第 4 節列出的內容會包含其中一部分，例如存成「我的濾鏡」時的設定數值（不含名稱）、是否用掉免費照片，以及是否完成解鎖。</p>
-<p>如果你開啟了 Android 的 Google 備份，Android 可能會把「我的濾鏡」和免費照片張數備份到你的 Google 帳號，方便換手機時還原。這份備份由 Google 依你的帳號保管，我們看不到。你在「設定 › 語言」（或 Android 設定）選的 App 語言由 Android 保存，不是由 App 保存，Android 自己的備份可能會把它還原。和使用統計選擇一起記下的語言只留在手機上，不會備份。</p>
+<p>如果你開啟了 Android 的 Google 備份，Android 可能會把「我的濾鏡」和免費照片張數備份到你的 Google 帳號，方便換手機時還原。這份備份由 Google 依你的帳號保管，我們看不到。你在「設定 › 語言 Language」（Android 13 以上才有這一列）或 Android 設定選的 App 語言由 Android 保存，不是由 App 保存，Android 自己的備份可能會把它還原。和使用統計選擇一起記下的語言只留在手機上，不會備份。</p>
 <p>解除安裝 App 會刪除這些資料，但已經存下的照片會留在手機上。</p>
 <p>「分享濾鏡」會把一個濾鏡做成一張 QR code 圖片。QR code 裡只有濾鏡的名稱、一組隨機產生的濾鏡代碼、用的相機、調整過的數值和版本號碼，沒有照片、位置或其他個人資料。圖片在手機上產生，不會傳給我們。要不要用其他 App 分享，或用「儲存圖片」存進相簿，都由你決定。拿到圖片的人都能讀出 QR code 的內容，包括濾鏡名稱。</p>
 
@@ -67,7 +67,7 @@
 <li>存成「我的濾鏡」時：它從哪一台內建相機調出來、效果版本，以及設定數值。不包含你取的名稱。</li>
 <li>付費頁面：從哪裡打開（例如免費照片用完時）和是哪一台相機、選了哪一種方案，以及是否完成解鎖。</li>
 <li>Google Analytics 自動記錄的項目：第一次開啟、每次使用的時段和時間長度、App 和系統更新、清除 App 資料和解除安裝 App，以及 Google Analytics 收到的 App 內購買、訂閱續訂、取消和退款（項目、金額和幣別，不含付款資料）。</li>
-<li>裝置和安裝資訊：裝置品牌、型號和類型（手機或平板）、系統版本、App 版本、語言（從 1.0.8 版起，如果你在「設定 › 語言」或 Android 設定選了 App 自己的語言，就是那個語言，否則是手機的語言）和時區，以及 App 是從哪個商店安裝的和 Google Play 提供的安裝來源。</li>
+<li>裝置和安裝資訊：裝置品牌、型號和類型（手機或平板）、系統版本、App 版本、語言（從 1.0.8 版起，如果你選了 App 自己的語言，這裡可能是那個語言，而不是手機的語言）和時區，以及 App 是從哪個商店安裝的和 Google Play 提供的安裝來源。</li>
 <li>大略位置：國家、地區或城市，由 Google 依網路位址（IP 位址）推估。Google Analytics 不保存 IP 位址。</li>
 <li>統計代碼：在這支手機上隨機產生的一組代碼（App 執行個體 ID），讓統計能分辨不同的手機。它和你的姓名、電子郵件或 Google 帳號沒有關聯。Firebase 另外會使用一組隨機的安裝 ID 來提供服務。</li>
 </ul>
@@ -95,7 +95,7 @@
 <ul>
 <li>購買 Pro 由 Google Play 處理。付款資料（例如信用卡號）只有 Google 拿得到，依 <a href="https://policies.google.com/privacy?hl=zh-TW">Google 隱私權政策</a>處理。</li>
 <li>App 會向手機上的 Google Play 查詢購買狀態（購買項目、狀態和購買憑證），用來解鎖 Pro。查詢結果存在手機上；只有在你分享使用統計時，才會依第 4 節傳送選了哪一種方案和是否完成解鎖。</li>
-<li>App 內含 Google 提供的 Google Play 帳單程式庫，用來購買和恢復購買。從第一次開啟 App 起，不論你是否分享使用統計、是否購買，這個程式庫都會自行把運作紀錄傳給 Google，內容包括：程式庫版本、App 的套件名稱和版本號、每次向 Google Play 連線或查詢的結果代碼和說明訊息、裝置品牌、製造商、型號、裝置代號和硬體名稱、系統版本和完整的系統版本識別碼、語言、時區、國家（語言和國家取自語言和地區設定：從 1.0.8 版起，如果你在「設定 › 語言」或 Android 設定選了 App 自己的語言，就取自那個語言，否則取自手機的設定）、SIM 卡的電信業者代碼、網路類型，以及 App 每次啟動時重新產生的一組隨機數字。這些紀錄由 Google 依 Google 隱私權政策處理，我們看不到，也無法關閉。</li>
+<li>App 內含 Google 提供的 Google Play 帳單程式庫，用來購買和恢復購買。從第一次開啟 App 起，不論你是否分享使用統計、是否購買，這個程式庫都會自行把運作紀錄傳給 Google，內容包括：程式庫版本、App 的套件名稱和版本號、每次向 Google Play 連線或查詢的結果代碼和說明訊息、裝置品牌、製造商、型號、裝置代號和硬體名稱、系統版本和完整的系統版本識別碼、語言、時區、國家（取自語言和地區設定；從 1.0.8 版起，如果你選了 App 自己的語言，語言和國家可能取自那個語言，而不是手機的設定）、SIM 卡的電信業者代碼、網路類型，以及 App 每次啟動時重新產生的一組隨機數字。這些紀錄由 Google 依 Google 隱私權政策處理，我們看不到，也無法關閉。</li>
 <li>Google Play 會在開發者後台提供訂單資訊，例如訂單編號、購買項目、金額、日期和國家或地區。我們只用它處理退款、客服和法律要求的財務紀錄，並依法律要求的期間保存。這些資料存放在 Google 的伺服器，可能位在台灣以外。</li>
 </ul>
 
@@ -127,7 +127,7 @@
 <p>不論哪個版本，我們都不出售或出租任何資料。</p>
 
 <h2>10. 資料安全</h2>
-<p>App 和 Google 之間經過網路的傳輸都經過加密（HTTPS）；檢查新版本時，App 只在手機上把查詢交給 Google Play 商店 App（見第 6 節）。第 3 節的資料存在 App 的私人空間，其他 App 無法讀取。存下的照片在手機共用的「Pictures/Toneroll」資料夾，有相片存取權限的其他 App（例如相簿）可以讀取；用「儲存圖片」存下的濾鏡 QR code 圖片也在這個資料夾。分享濾鏡時，圖片先暫存在 App 的私人空間，只有你在分享選單選的 App 能讀取這一張，暫存的圖片之後會自動刪除。只有開發者本人能進入統計和訂單的後台。</p>
+<p>App 和 Google 之間經過網路的傳輸都經過加密（HTTPS）；檢查新版本時，App 只在手機上把查詢交給 Google Play 商店 App（見第 6 節）。第 3 節清單中的資料存在 App 的私人空間，其他 App 無法讀取。存下的照片在手機共用的「Pictures/Toneroll」資料夾，有相片存取權限的其他 App（例如相簿）可以讀取；用「儲存圖片」存下的濾鏡 QR code 圖片也在這個資料夾。分享濾鏡時，圖片先暫存在 App 的私人空間，只有你在分享選單選的 App 能讀取這一張，暫存的圖片之後會自動刪除。只有開發者本人能進入統計和訂單的後台。</p>
 
 <h2>11. 你的權利</h2>
 <p>依《個人資料保護法》第 3 條，對於我們保有的你的資料，你可以：查詢或請求閱覽、請求製給複製本、請求補充或更正、請求停止蒐集、處理或利用，以及請求刪除。</p>
@@ -183,16 +183,16 @@
 <li>The cameras in Favorites, and the cameras in Recently used.</li>
 <li>Which tips you have already seen.</li>
 <li>Whether Grid, Level and Volume keys shoot are switched on.</li>
-<li>Whether “Remember last camera and ratio” is switched on; while it is on, also the camera and the picture ratio the camera screen used last (from version 1.0.8). These are not backed up. The switch and what it keeps are not sent, and the app sends no usage statistic of its own when it starts on the kept camera; if you share usage statistics, saving a photo and the other actions in section 4 still send the camera and the shape used then.</li>
-<li>Your answer about sharing usage statistics, and your last three statistics IDs (see section 4). From version 1.0.8, when you answer the notice about usage statistics (when you first open the app, or when you turn sharing on in Settings › Privacy), the answer also keeps the language that notice was shown in (Chinese or English). Turning sharing off removes it.</li>
+<li>Whether “Remember last camera and ratio” is switched on; while it is on, also the camera and the picture ratio the camera screen used last (from version 1.0.8). These are not backed up. The switch and what it keeps are not sent, and the app sends no usage statistic of its own when it starts on the kept camera; if you share usage statistics, saving a photo still sends the camera and the shape used then, as section 4 describes.</li>
+<li>Your answer about sharing usage statistics, and your last three statistics IDs (see section 4). From version 1.0.8, when you answer the notice about usage statistics (the one shown when you first open the app, or the one that opens when you turn sharing on in Settings › Privacy), either answer also keeps the language that notice was shown in (Chinese or English). Closing the notice without an answer changes nothing. Turning sharing off removes the language.</li>
 </ul>
 <p>If you share usage statistics, the items in section 4 include part of this data, such as the setting values when you save to My filters (never the name), whether a free photo was used, and whether Pro was unlocked.</p>
-<p>If Android’s Google backup is on, Android may back up My filters and the free photo counts to your Google Account, so they can be restored on a new phone. Google keeps this backup under your account, and we cannot see it. The app language you choose in Settings › Language (or in Android’s settings) is kept by Android, not by the app, and Android’s own backup may bring it back. The language kept with your answer about usage statistics stays on the phone and is not backed up.</p>
+<p>If Android’s Google backup is on, Android may back up My filters and the free photo counts to your Google Account, so they can be restored on a new phone. Google keeps this backup under your account, and we cannot see it. The app language you choose in Settings › 語言 Language (a row on Android 13 and later) or in Android’s settings is kept by Android, not by the app, and Android’s own backup may bring it back. The language kept with your answer about usage statistics stays on the phone and is not backed up.</p>
 <p>Uninstalling the app deletes this data, but the photos you saved stay on your phone.</p>
 <p>“Share filter” turns one filter into a QR code picture. The QR code holds only the filter’s name, a randomly made filter code, the camera it uses, the values you changed and version numbers. It holds no photo, no location and no other personal data. The picture is made on your phone and is not sent to us. Whether you share it through another app, or keep it in your gallery with “Save picture”, is up to you. Anyone who gets the picture can read what the QR code holds, including the filter’s name.</p>
 
 <h2>4. Usage statistics (your choice)</h2>
-<p>The first time you open the app, it asks whether you want to share usage statistics. The two answers are the same size, and every feature works without sharing. Before you answer, and after you choose “Don’t share”, the app sends no usage statistics (for the logs of the purchase feature itself, see section 5; for the check for a new version, see section 6). You can change your choice at any time in Settings › Privacy.</p>
+<p>The first time you open the app, it asks whether you want to share usage statistics. The two answers are the same size, and every feature works without sharing. Before you answer, and after you choose “Don't share”, the app sends no usage statistics (for the logs of the purchase feature itself, see section 5; for the check for a new version, see section 6). You can change your choice at any time in Settings › Privacy.</p>
 
 <h3>What is sent when you share</h3>
 <ul>
@@ -202,7 +202,7 @@
 <li>When you save to My filters: the built-in camera it was made from, the effect version, and the setting values. Never the name you gave it.</li>
 <li>The paywall: where it was opened from (for example, when the free photos ran out) and for which camera, which plan you chose, and whether Pro was unlocked.</li>
 <li>Events that Google Analytics records automatically: first open, when and how long you use the app, app and system updates, clearing the app’s data and uninstalling the app, and any in-app purchases, subscription renewals, cancellations and refunds that Google Analytics receives (the item, amount and currency, never payment details).</li>
-<li>Device and install details: device brand, model and type (phone or tablet), system version, app version, language (from version 1.0.8, the app’s own language if you chose one in Settings › Language or in Android’s settings, otherwise the phone’s) and time zone, and which app store the app was installed from, with the install source that Google Play reports.</li>
+<li>Device and install details: device brand, model and type (phone or tablet), system version, app version, language (from version 1.0.8, if you chose an app language, this may be that language instead of the phone’s) and time zone, and which app store the app was installed from, with the install source that Google Play reports.</li>
 <li>Approximate location: country, region or city, estimated by Google from the network (IP) address. Google Analytics does not store IP addresses.</li>
 <li>A statistics ID: a random code created on this phone (the app instance ID), so the statistics can tell phones apart. It is not linked to your name, email address or Google Account. Firebase also uses a random installation ID to provide its service.</li>
 </ul>
@@ -230,7 +230,7 @@
 <ul>
 <li>Google Play handles Pro purchases. Only Google receives your payment details (such as your card number), under the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</li>
 <li>The app asks Google Play on your phone for your purchase status (the item, its state and the purchase token) to unlock Pro. The result is kept on your phone. Only if you share usage statistics are the plan you chose and whether Pro was unlocked sent, as section 4 describes.</li>
-<li>The app includes the Google Play Billing Library, made by Google, for buying and restoring purchases. From the first time you open the app, whether or not you share usage statistics or buy anything, this library sends its own logs to Google. They include the library version, the app’s package name and version number, the result code and message of each request to Google Play, device brand, manufacturer, model, device code name and hardware name, system version and the full system build name (build fingerprint), language, time zone, country (the language and country are taken from the language and region settings: from version 1.0.8, the app’s own language if you chose one in Settings › Language or in Android’s settings, otherwise the phone’s), the SIM card’s mobile carrier code, network type, and a random number that is new each time the app starts. Google handles these logs under the Google Privacy Policy. We cannot see them or turn them off.</li>
+<li>The app includes the Google Play Billing Library, made by Google, for buying and restoring purchases. From the first time you open the app, whether or not you share usage statistics or buy anything, this library sends its own logs to Google. They include the library version, the app’s package name and version number, the result code and message of each request to Google Play, device brand, manufacturer, model, device code name and hardware name, system version and the full system build name (build fingerprint), language, time zone, country (taken from the language and region settings; from version 1.0.8, if you chose an app language, the language and country may come from it instead of the phone’s settings), the SIM card’s mobile carrier code, network type, and a random number that is new each time the app starts. Google handles these logs under the Google Privacy Policy. We cannot see them or turn them off.</li>
 <li>Google Play shows us order details in the developer console, such as the order number, item, amount, date and country or region. We use them only for refunds, support and the financial records the law requires, and keep them as long as the law requires. This data is kept on Google’s servers, which may be outside Taiwan.</li>
 </ul>
 
@@ -262,7 +262,7 @@
 <p>In every version, we never sell or rent any data.</p>
 
 <h2>10. Security</h2>
-<p>Data sent over the network between the app and Google is encrypted (HTTPS); for the check for a new version, the app only hands the question to the Google Play Store app on the phone (see section 6). The data in section 3 is kept in the app’s private storage, which other apps cannot read. Saved photos go to the phone’s shared “Pictures/Toneroll” folder, which other apps with photo access (such as your gallery) can read. Filter QR code pictures kept with “Save picture” go to the same folder. When you share a filter, the picture is first kept in the app’s private storage, only the app you pick in the share menu can read that one picture, and kept pictures are deleted automatically later. Only the developer can open the statistics and order consoles.</p>
+<p>Data sent over the network between the app and Google is encrypted (HTTPS); for the check for a new version, the app only hands the question to the Google Play Store app on the phone (see section 6). The data listed in section 3 is kept in the app’s private storage, which other apps cannot read. Saved photos go to the phone’s shared “Pictures/Toneroll” folder, which other apps with photo access (such as your gallery) can read. Filter QR code pictures kept with “Save picture” go to the same folder. When you share a filter, the picture is first kept in the app’s private storage, only the app you pick in the share menu can read that one picture, and kept pictures are deleted automatically later. Only the developer can open the statistics and order consoles.</p>
 
 <h2>11. Your rights</h2>
 <p>Under Article 3 of Taiwan’s Personal Data Protection Act, for the data we hold about you, you may ask whether we hold it and ask to see it, ask for a copy, ask us to add to or correct it, ask us to stop collecting, processing or using it, and ask us to delete it.</p>
