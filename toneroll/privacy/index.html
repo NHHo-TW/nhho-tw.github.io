@@ -33,7 +33,7 @@
 <li>App 使用相機權限，只為了顯示取景畫面、拍照，以及使用「掃描濾鏡」時讀取 QR code。</li>
 <li>濾鏡效果都在手機上計算。照片存在手機的「Pictures/Toneroll」資料夾。本 App 不會自行上傳照片（「分享」見下方）。</li>
 <li>存下的照片會記錄拍攝時間，不記錄位置。App 不要求定位權限。</li>
-<li>使用「編輯照片」時，你透過 Android 的相片挑選工具選一張照片。App 只讀取這張照片和它的拍攝時間，並把拍攝時間寫進新存的照片。</li>
+<li>使用「編輯照片」時，你透過 Android 的相片挑選工具選一張照片。App 只讀取這張照片和它的拍攝時間，並把拍攝時間寫進新存的照片；讀不到拍攝時間時，寫入儲存的時間。</li>
 <li>從 1.0.7 版起，App 裡的照片頁會顯示這個 App 在這次安裝期間存下、仍在「Pictures/Toneroll」資料夾而且 App 仍可讀取的照片。App 不要求整個相簿的讀取權限：除了本 App 存下的照片，它只能讀取你透過 Android 相片挑選工具選取的照片。在照片頁按「編輯」時，App 直接開啟你正在看的那張照片（不經過相片挑選工具），讀取和寫入的內容與「編輯照片」相同。</li>
 <li>在照片頁按「分享」時，App 把你正在看的那張照片交給 Android 的分享選單，由你選擇的 App 取得這張照片。App 不會自行上傳照片；照片交給其他 App 之後，怎麼處理由那個 App 決定。</li>
 <li>使用「掃描濾鏡」時，App 在手機上從相機畫面，或從你用 Android 相片挑選工具選的一張圖片，讀取濾鏡的 QR code。這些畫面和圖片不會存下，也不會上傳。</li>
@@ -54,16 +54,16 @@
 <p>如果你分享使用統計，第 4 節列出的內容會包含其中一部分，例如存成「我的濾鏡」時的設定數值（不含名稱）、是否用掉免費照片，以及是否完成解鎖。</p>
 <p>如果你開啟了 Android 的 Google 備份，Android 可能會把「我的濾鏡」和免費照片張數備份到你的 Google 帳號，方便換手機時還原。這份備份由 Google 依你的帳號保管，我們看不到。你在「設定 › 語言 Language」（Android 13 以上才有這一列）或 Android 設定選的 App 語言由 Android 保存，不是由 App 保存，Android 自己的備份可能會把它還原。和使用統計選擇一起記下的語言只留在手機上，不會備份。</p>
 <p>解除安裝 App 會刪除這支手機上本節列出的資料，但已經存下的照片會留在手機上。</p>
-<p>「分享濾鏡」會把一個濾鏡做成一張 QR code 圖片。QR code 裡只有濾鏡的名稱、一組隨機產生的濾鏡代碼、用的相機、調整過的數值和版本號碼，沒有照片、位置或其他個人資料。圖片在手機上產生，不會傳給我們。要不要用其他 App 分享，或用「儲存圖片」存進相簿，都由你決定。拿到圖片的人都能讀出 QR code 的內容，包括濾鏡名稱。</p>
+<p>「分享濾鏡」會把一個濾鏡做成一張 QR code 圖片。QR code 裡只有濾鏡的名稱、用的相機、調整過的數值和版本號碼；分享「我的濾鏡」時，還有它的濾鏡代碼（建立濾鏡時隨機產生）。QR code 裡沒有照片、位置或其他個人資料。圖片在手機上產生，不會傳給我們。要不要用其他 App 分享，或用「儲存圖片」存進相簿，都由你決定。拿到圖片的人都能讀出 QR code 的內容，包括濾鏡名稱。</p>
 
 <h2>4. 使用統計（由你選擇）</h2>
-<p>第一次開啟 App 時，App 會問你要不要「分享使用統計」。兩個選項一樣大，不分享也能使用全部功能。在你回答之前，以及選擇「不要分享」之後，App 都不會傳送使用統計（購買功能本身的運作紀錄見第 5 節，檢查新版本見第 6 節）。你隨時可以在「設定 › 隱私」改變選擇。</p>
+<p>第一次開啟 App 時，App 會問你要不要「分享使用統計」。兩個選項一樣大，不分享也能使用全部功能。在你回答之前，以及選擇「不要分享」之後，App 都不會傳送使用統計（購買功能本身的運作紀錄見第 5 節，檢查新版本見第 6 節）。只有一個例外：如果你曾在 1.0.5 以前的測試版分享使用統計，之後在 1.0.6 或 1.0.7 改成不要分享，第一次開啟 1.0.8 時，Google Analytics 可能在 App 套用你的選擇之前，依舊的設定記下並傳送少量自動記錄的項目（例如 App 更新）；App 接著關閉收集、清除手機上的統計資料，之後不再傳送。新安裝的 App 不受影響。你隨時可以在「設定 › 隱私」改變選擇。</p>
 
 <h3>分享時會傳送的內容</h3>
 <ul>
 <li>看了哪一台相機或哪一個濾鏡，以及它屬於擴充相機、基礎相機還是我的濾鏡。</li>
 <li>存下照片時：用的相機、照片來自拍照還是編輯、形狀（照片比例）、相框、是否加上日期戳記、錄影帶字樣、是否開閃光燈，以及是否用掉一張免費照片。</li>
-<li>完成「調整」時：改了哪些設定，以及新的數值（例如曝光 +0.35）。</li>
+<li>完成「調整」時：改了哪些設定，以及新的數值（例如曝光 +0.35）。如果改了相框、漏光、日期戳記（是否加上和樣式）、錄影帶字樣或形狀其中一項，相框、日期戳記、錄影帶字樣和形狀目前的設定會一起送出，包括沒有改的。</li>
 <li>存成「我的濾鏡」時：它從哪一台內建相機調出來、效果版本，以及設定數值。不包含你取的名稱。</li>
 <li>付費頁面：從哪裡打開（例如免費照片用完時）和是哪一台相機、選了哪一種方案，以及是否完成解鎖。</li>
 <li>Google Analytics 自動記錄的項目：第一次開啟、每次使用的時段和時間長度、App 和系統更新、清除 App 資料和解除安裝 App。Google Play 目前未連結至 Google Analytics，因此 Google Analytics 不會透過這項連結收到購買明細、訂閱續訂、取消或退款資料。</li>
@@ -168,7 +168,7 @@
 <li>The app uses the camera permission only to show the viewfinder, take photos, and read filter QR codes when you use “Scan a filter”.</li>
 <li>All filter effects are computed on your phone. Photos are saved in the phone’s “Pictures/Toneroll” folder. The app does not upload photos by itself (for “Share”, see below).</li>
 <li>Saved photos record the time they were taken, but not the location. The app does not ask for location permission.</li>
-<li>When you use “Edit a photo”, you choose one photo with Android’s photo picker. The app reads only that photo and the time it was taken, and writes that time into the new photo it saves.</li>
+<li>When you use “Edit a photo”, you choose one photo with Android’s photo picker. The app reads only that photo and the time it was taken, and writes that time into the new photo it saves; when it cannot read that time, it writes the time of saving.</li>
 <li>From version 1.0.7, the photo page in the app shows the photos this app saved since it was installed, as long as they are still in the “Pictures/Toneroll” folder and the app can still read them. The app does not ask for permission to read your whole photo library: besides the photos it saved itself, it can read only the photos you choose with Android’s photo picker. When you press “Edit” on the photo page, the app opens the photo you are looking at directly (without the photo picker); it reads and writes the same things as “Edit a photo”.</li>
 <li>When you press “Share” on the photo page, the app hands the photo you are looking at to Android’s share menu, and the app you choose receives that photo. The app never uploads photos by itself; once a photo is handed to another app, that app decides what happens to it.</li>
 <li>When you use “Scan a filter”, the app reads a filter’s QR code on your phone, from the camera view or from one picture you choose with Android’s photo picker. These views and pictures are not saved and never uploaded.</li>
@@ -189,16 +189,16 @@
 <p>If you share usage statistics, the items in section 4 include part of this data, such as the setting values when you save to My filters (never the name), whether a free photo was used, and whether Pro was unlocked.</p>
 <p>If Android’s Google backup is on, Android may back up My filters and the free photo counts to your Google Account, so they can be restored on a new phone. Google keeps this backup under your account, and we cannot see it. The app language you choose in Settings › 語言 Language (available on Android 13 and later) or in Android’s settings is kept by Android, not by the app, and Android’s own backup may restore it. The notice language recorded with your answer about usage statistics stays on the phone and is not backed up.</p>
 <p>Uninstalling the app deletes the data listed in this section from your phone, but the photos you saved stay on your phone.</p>
-<p>“Share filter” turns one filter into a QR code picture. The QR code holds only the filter’s name, a randomly made filter code, the camera it uses, the values you changed and version numbers. It holds no photo, no location and no other personal data. The picture is made on your phone and is not sent to us. Whether you share it through another app, or keep it in your gallery with “Save picture”, is up to you. Anyone who gets the picture can read what the QR code holds, including the filter’s name.</p>
+<p>“Share filter” turns one filter into a QR code picture. The QR code holds only the filter’s name, the camera it uses, the values you changed and version numbers; for one of My filters, also its filter code (made at random when the filter was created). It holds no photo, no location and no other personal data. The picture is made on your phone and is not sent to us. Whether you share it through another app, or keep it in your gallery with “Save picture”, is up to you. Anyone who gets the picture can read what the QR code holds, including the filter’s name.</p>
 
 <h2>4. Usage statistics (your choice)</h2>
-<p>The first time you open the app, it asks whether you want to share usage statistics. The two answers are the same size, and every feature works without sharing. Before you answer, and after you choose “Don't share”, the app sends no usage statistics (for the logs of the purchase feature itself, see section 5; for the check for a new version, see section 6). You can change your choice at any time in Settings › Privacy.</p>
+<p>The first time you open the app, it asks whether you want to share usage statistics. The two answers are the same size, and every feature works without sharing. Before you answer, and after you choose “Don't share”, the app sends no usage statistics (for the logs of the purchase feature itself, see section 5; for the check for a new version, see section 6). There is one exception: if you shared usage statistics in a test version up to 1.0.5 and then chose not to share in 1.0.6 or 1.0.7, the first time you open 1.0.8, Google Analytics may record and send a few automatically recorded items (such as an app update) under the old setting before the app applies your choice. The app then turns collection off and clears the statistics data on your phone, and nothing more is sent. New installs are not affected. You can change your choice at any time in Settings › Privacy.</p>
 
 <h3>What is sent when you share</h3>
 <ul>
 <li>Which camera or filter you looked at, and whether it is one of the Extra cameras, the Basic cameras or My filters.</li>
 <li>When you save a photo: the camera used, whether the photo came from the camera or the editor, the Shape (the aspect ratio), the Frame, whether the Date stamp is on, the Tape text style, whether the flash was on, and whether a free photo was used.</li>
-<li>When you finish “Adjust”: which settings you changed and their new values (for example, exposure +0.35).</li>
+<li>When you finish “Adjust”: which settings you changed and their new values (for example, exposure +0.35). If you changed one of the Frame, the Light leak, the Date stamp (on or off, and its style), the Tape text style or the Shape, the current values of the Frame, the Date stamp, the Tape text style and the Shape are sent together, including the ones you did not change.</li>
 <li>When you save to My filters: the built-in camera it was made from, the effect version, and the setting values. Never the name you gave it.</li>
 <li>The payment page: where it was opened from (for example, when the free photos ran out) and for which camera, which plan you chose, and whether Pro was unlocked.</li>
 <li>Events that Google Analytics records automatically: first open, when and how long you use the app, app and system updates, clearing the app’s data and uninstalling the app. Google Play is not linked to Google Analytics, so Analytics receives no purchase details, subscription renewals, cancellations, or refunds through that link.</li>
