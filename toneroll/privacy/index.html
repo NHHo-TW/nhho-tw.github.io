@@ -18,7 +18,7 @@
 <ul>
 <li>照片只在你的手機上處理，App 不會自行上傳，我們也看不到。只有你按「分享」並選擇接收的 App 時，本 App 才會主動把照片交給那個 App。</li>
 <li>使用統計只有在你選擇「分享使用統計」之後才會傳送（第 4 節說明一個限於舊測試版的例外）。不分享也能使用全部功能。</li>
-<li>從 1.0.9 版起，App 會向手機上的 Google Play 詢問帳戶所屬的國家或地區，在法律要求的地方也詢問年齡範圍，只在手機上用來決定能不能問你、能不能傳送使用統計（見第 4 節）。</li>
+<li>從 1.0.9 版起，App 啟動時會向手機上的 Google Play 詢問你的 Google Play 帳戶的國家或地區；如果 Google Play 回報這個帳戶適用要求提供年齡的法律，也會詢問年齡範圍。這些資訊只在手機上用來決定能不能問你要不要分享使用統計、能不能傳送，App 不會存下，也不會傳給我們（見第 4 節）。</li>
 <li>購買功能使用的 Google Play 帳單程式庫，會自行把運作紀錄傳給 Google（見第 5 節）。</li>
 <li>從 1.0.5 版起，App 會向手機上的 Google Play 商店 App 查詢有沒有新版本，不論你是否分享使用統計都會查詢；Google 說明這項查詢會收集裝置中繼資料和 App 版本（見第 6 節）。</li>
 <li>目前的版本不放廣告、不使用廣告 ID。我們不出售或出租任何資料。</li>
@@ -51,6 +51,7 @@
 <li>「輔助網格」、「水平儀」和「音量鍵拍照」的開關設定。</li>
 <li>「記住上次的相機和比例」的開關設定；開啟時，還有相機畫面最後用的相機和照片比例（從 1.0.8 版起）。這些不會備份。開關設定和記住的內容不會傳送，App 回到記住的相機時也不會另外傳送使用統計；如果你分享使用統計，存下照片時仍會依第 4 節傳送當時用的相機和形狀。</li>
 <li>你對「分享使用統計」的選擇，以及最近三組統計代碼（見第 4 節）。從 1.0.8 版起，你回答使用統計的通知時（第一次開啟 App 時的通知，或在「設定 › 隱私」打開分享時出現的通知），不論選哪一個答案，也會記下那份通知的語言（中文或英文）；沒有回答就關掉通知，不會改變原本的紀錄；關閉已開啟的分享時，會刪除這筆語言紀錄。</li>
+<li>從 1.0.9 版起，一筆「是／否」紀錄：「國家和年齡檢查」是否讓 App 略過了啟動時的使用統計詢問（見第 4 節）。</li>
 </ul>
 <p>如果你分享使用統計，第 4 節列出的內容會包含其中一部分，例如存成「我的濾鏡」時的設定數值（不含名稱）、是否用掉免費照片，以及是否完成解鎖。</p>
 <p>如果你開啟了 Android 的 Google 備份，Android 可能會把「我的濾鏡」和免費照片張數備份到你的 Google 帳號，方便換手機時還原。這份備份由 Google 依你的帳號保管，我們看不到。你在「設定 › 語言 Language」（Android 13 以上才有這一列）或 Android 設定選的 App 語言由 Android 保存，不是由 App 保存，Android 自己的備份可能會把它還原。和使用統計選擇一起記下的語言只留在手機上，不會備份。</p>
@@ -58,14 +59,15 @@
 <p>「分享濾鏡」會把一個濾鏡做成一張 QR code 圖片。QR code 裡只有濾鏡的名稱、用的相機、調整過的數值和版本號碼；分享「我的濾鏡」時，還有它的濾鏡代碼（建立濾鏡時隨機產生）。App 不會把照片、位置或其他個人資料加進 QR code，但你寫在濾鏡名稱裡的文字會原樣放進去。圖片在手機上產生，不會傳給我們。要不要用其他 App 分享，或用「儲存圖片」存進相簿，都由你決定。拿到圖片的人都能讀出 QR code 的內容，包括濾鏡名稱。</p>
 
 <h2>4. 使用統計（由你選擇）</h2>
-<p>第一次開啟 App 時，如果下面的「國家和年齡檢查」允許，App 會問你要不要「分享使用統計」。兩個選項一樣大，不分享也能使用全部功能。在你回答之前，以及選擇「不要分享」之後，App 都不會傳送使用統計（購買功能本身的運作紀錄見第 5 節，檢查新版本見第 6 節）。只有一個例外：如果你曾在 1.0.0 到 1.0.5（含）的測試版分享使用統計，後來在 1.0.6 或 1.0.7 改成不要分享，而且第一次開啟 1.0.8 時分享仍是關閉的，那次開啟時，Google Analytics 可能在 App 套用你的選擇之前，依舊的設定記下自動記錄的項目（例如 App 更新）。這些項目有沒有送出、送了幾筆，我們無法確認。App 接著關閉收集、清除手機上的統計資料並換掉統計代碼（見下面「停止分享」），之後不再傳送。新安裝的 App 不受影響。你隨時可以在「設定 › 隱私」改變選擇。</p>
+<p>第一次開啟 App 時，如果下面的「國家和年齡檢查」允許，App 會問你要不要「分享使用統計」。兩個選項一樣大，不分享也能使用全部功能。在你回答之前，以及選擇「不要分享」之後，App 都不會傳送使用統計（購買功能本身的運作紀錄見第 5 節，檢查新版本見第 6 節）。只有一個例外：如果你曾在 1.0.0 到 1.0.5（含）的測試版分享使用統計，後來在 1.0.6 或 1.0.7 改成不要分享，而且第一次開啟 1.0.8 或之後的版本時分享仍是關閉的，那次開啟時，Google Analytics 可能在 App 套用你的選擇之前，依舊的設定記下自動記錄的項目（例如 App 更新）。這些項目有沒有送出、送了幾筆，我們無法確認。App 接著關閉收集、清除手機上的統計資料並換掉統計代碼（見下面「停止分享」），之後不再傳送。新安裝的 App 不受影響。你隨時可以在「設定 › 隱私」關閉分享；在那裡打開分享時，App 會先做一次下面的「國家和年齡檢查」。</p>
 
 <h3>國家和年齡檢查（1.0.9 版起）</h3>
-<p>每次開啟 App 時，App 會向這支手機上的 Google Play 詢問你的 Google Play 帳戶所屬的國家或地區。如果 Google Play 回報有法律要求它提供使用者的年齡（目前是美國德州，2027 年 1 月 1 日起也包括加州），App 也會詢問年齡範圍。在「設定 › 隱私」打開「分享使用統計」時，App 會再檢查一次。</p>
-<p>App 只在手機上使用這些資訊：用來決定這次開啟 App 時能不能問你、能不能傳送使用統計，以及遵守這些法律。App 不會把國家、年齡範圍或檢查結果放進 Firebase 或使用統計，也不會保存它們。App 只保存一個「是／否」紀錄：第一次開啟時因為檢查而沒有詢問。之後檢查允許詢問時，這個紀錄就會清除。</p>
-<p>在某些國家或地區，App 不會詢問任何人，所有功能照常使用。在法律要求 Google Play 提供年齡的地方，只有 Google Play 確認為成年、而且帳戶沒有受到家長監督的人會被詢問。</p>
-<p>如果你之前選擇分享，而這次的檢查不允許，App 會保留你的選擇，在檢查允許之前不傳送新的使用統計。之前已經收集的統計，Google 的程式庫仍可能上傳。如果前一次開啟 App 時允許傳送，Google 的程式庫可能在 App 關閉收集之前，先記下一些它自動記錄的項目。會有幾筆、會不會送出，我們無法確認。</p>
-<p>不論檢查結果如何，關閉分享都和以前一樣：App 會停止傳送、請 Google 刪除安裝 ID，並立刻換掉統計代碼。</p>
+<p>App 每次啟動時，會向這支手機上的 Google Play 詢問兩件事：你的 Google Play 帳戶的國家或地區（Google Play 付款用的國家或地區，可能和你住的地方不同），以及這個帳戶是否適用要求 Google Play 提供使用者年齡的法律（例如美國德州的法律）。哪些帳戶適用，由 Google Play 決定。如果 Google Play 回報適用，App 會再向 Google Play 要求年齡範圍。不論你是否分享使用統計，App 啟動時都會做這個檢查。App 還在背景執行、你回到 App 時，不會重新檢查；App 重新啟動時才會。你在「設定 › 隱私」打開「分享使用統計」時，App 也會再檢查一次。</p>
+<p>只有在帳戶的國家或地區是我們提供使用統計的地方，而且檢查允許時，App 才會問你要不要分享使用統計，也才會傳送。對適用上述法律的帳戶，只有 Google Play 回報年齡範圍為 18 歲以上、而且帳戶沒有受到家長監督時，檢查才會允許。Google Play 回報的年齡範圍可能來自帳戶使用者自己填寫、Google 的估計，或經過驗證。檢查不允許或沒辦法完成時，App 不會詢問，也不會傳送，所有功能照常使用。你在「設定 › 隱私」打開分享而檢查不允許時，開關下方會說明原因。</p>
+<p>如果你還沒回答，App 啟動後最多等 3 秒的檢查結果，這段時間會顯示「準備中…」。檢查在 3 秒內允許時，App 會問你；否則 App 會直接開啟相機，在下次啟動之前不會再問。如果啟動時的檢查明確不允許詢問，App 會記下一個「是／否」紀錄，之後啟動時就不再等待，也不再詢問；之後任何一次檢查允許詢問時（例如你在「設定 › 隱私」打開分享時），這筆紀錄就會清除。</p>
+<p>App 只在手機上、在這次執行期間使用檢查結果。App 不會把帳戶的國家或地區、年齡範圍、年齡範圍的來源或檢查結果放進使用統計或 Firebase，也不會存下它們；App 只存下上面那筆「是／否」紀錄。</p>
+<p>如果你已經選擇分享，App 啟動時會先等檢查結果。等待期間，App 自己記錄的項目最多 20 筆暫存在記憶體：檢查允許就傳送；檢查不允許或沒辦法完成時就丟棄，並暫停收集，「設定 › 隱私」會顯示「這個 Google Play 帳戶目前暫停傳送使用統計。」。暫停時，App 保留你的選擇和統計代碼，不再收集新的使用統計；之後某次啟動時的檢查允許，就會恢復傳送。之前已經收集的統計，Google 的程式庫仍可能上傳。如果上一次執行時允許傳送，Google 的程式庫也可能在暫停生效之前，先記下一些它自動記錄的項目；會有幾筆、會不會送出，我們無法確認。</p>
+<p>不論檢查結果如何，你隨時都可以在「設定 › 隱私」關閉分享，效果和以前一樣（見下面「停止分享」）：App 會停止傳送、請 Google 刪除安裝 ID，並換掉統計代碼。</p>
 
 <h3>分享時會傳送的內容</h3>
 <ul>
@@ -94,10 +96,10 @@
 
 <h3>保存多久</h3>
 <p>和統計代碼連在一起的詳細紀錄保存 2 個月，之後由 Google 自動刪除。Google 大約每個月執行一次刪除，所以實際上可能多留幾週。不含統計代碼的彙總數字（例如「某台相機這個月存了 500 張照片」）會在 App 提供期間繼續保存。</p>
-<p>Firebase 的安裝 ID 不受 2 個月的設定限制：在你分享期間由 Google 保存；你關閉分享時，App 會請 Google 刪除它；這支手機上的 App 大約 270 天沒有使用它時，Google 也會自動刪除。1.0.6 和 1.0.7 關閉分享時沒辦法提出這個要求：如果你之前在 1.0.0 到 1.0.5（含）的測試版分享過，而且第一次開啟 1.0.8 時分享仍是關閉的，App 會在那時請 Google 刪除它。</p>
+<p>Firebase 的安裝 ID 不受 2 個月的設定限制：在你分享期間由 Google 保存；你關閉分享時，App 會請 Google 刪除它；這支手機上的 App 大約 270 天沒有使用它時，Google 也會自動刪除。1.0.6 和 1.0.7 關閉分享時沒辦法提出這個要求：如果你之前在 1.0.0 到 1.0.5（含）的測試版分享過，而且第一次開啟 1.0.8 或之後的版本時分享仍是關閉的，App 會在那時請 Google 刪除它。</p>
 
 <h3>停止分享</h3>
-<p>在「設定 › 隱私」關閉「分享使用統計」後，App 會停止傳送使用統計，並換掉這支手機的統計代碼，之後的統計無法和之前的連在一起；再開啟時會使用新的代碼。舊的代碼只留在「設定 › 隱私」的清單裡（最近三組），方便你要求刪除，不會再用來傳送資料。已經傳送的資料會依上面「保存多久」說明的期限刪除，或依你的要求提早刪除。1.0.6 和 1.0.7 關閉分享時沒辦法換掉代碼：如果你之前在 1.0.0 到 1.0.5（含）的測試版分享過，而且第一次開啟 1.0.8 時分享仍是關閉的，代碼會在那時才換掉（見本節開頭的例外）；如果那時分享已經又打開，App 會繼續使用原本的代碼，想換新的代碼，可以在「設定 › 隱私」關閉分享再打開。</p>
+<p>在「設定 › 隱私」關閉「分享使用統計」後，App 會停止傳送使用統計，並換掉這支手機的統計代碼，之後的統計無法和之前的連在一起；再開啟時會使用新的代碼。舊的代碼只留在「設定 › 隱私」的清單裡（最近三組），方便你要求刪除，不會再用來傳送資料。已經傳送的資料會依上面「保存多久」說明的期限刪除，或依你的要求提早刪除。1.0.6 和 1.0.7 關閉分享時沒辦法換掉代碼：如果你之前在 1.0.0 到 1.0.5（含）的測試版分享過，而且第一次開啟 1.0.8 或之後的版本時分享仍是關閉的，代碼會在那時才換掉（見本節開頭的例外）；如果那時分享已經又打開，App 會繼續使用原本的代碼，想換新的代碼，可以在「設定 › 隱私」關閉分享再打開。</p>
 
 <h2>5. 購買</h2>
 <ul>
@@ -143,7 +145,7 @@
 <p>如果你住在台灣以外，也可以用同樣的方式提出上述請求；你所在地的法律可能給你更多權利。</p>
 
 <h2>12. 兒童</h2>
-<p>這個 App 不是為 13 歲以下的兒童設計的。在法律要求 Google Play 提供年齡的地方，App 只詢問 Google Play 確認為成年的人要不要分享使用統計（見第 4 節「國家和年齡檢查」）。如果你認為有兒童透過 App 傳送了使用統計，請來信告訴我們，我們會刪除。</p>
+<p>這個 App 不是為 13 歲以下的兒童設計的。如果 Google Play 回報帳戶適用要求提供年齡的法律，只有 Google Play 回報年齡範圍為 18 歲以上、而且帳戶沒有受到家長監督時，App 才會問要不要分享使用統計（見第 4 節「國家和年齡檢查」）。如果你認為有兒童透過 App 傳送了使用統計，請來信告訴我們，我們會刪除。</p>
 
 <h2>13. 政策變更</h2>
 <p>政策變更時，我們會更新本頁的生效日期。如果使用統計要傳送更多種類的內容，App 會先再問你一次，得到同意後才開始傳送。</p>
@@ -161,7 +163,7 @@
 <ul>
 <li>Your photos are processed only on your phone. The app never uploads them by itself, and we never see them. The app itself hands a photo to another app only when you press “Share” and choose that app.</li>
 <li>Usage statistics are sent only after you choose “Share usage statistics” (section 4 describes one exception for earlier test versions). Every feature works without sharing.</li>
-<li>Since version 1.0.9, the app asks Google Play on your phone for your account's country or region, and where a law requires it also for an age range, and uses them only on the phone to decide whether it may ask you and whether it may send usage statistics (see section 4).</li>
+<li>Since version 1.0.9, when the app starts, it asks Google Play on your phone for your Google Play account’s country or region. If Google Play reports that a law requiring it to provide users’ ages applies to the account, the app also asks for an age range. The app uses this information only on your phone, to decide whether it may ask you to share usage statistics and whether it may send them. It does not keep this information or send it to us (see section 4).</li>
 <li>The Google Play Billing Library, which the purchase feature uses, sends its own logs to Google (see section 5).</li>
 <li>Since version 1.0.5, the app asks the Google Play Store app on your phone whether a newer version exists, whether or not you share usage statistics. Google says this check collects device metadata and the app version (see section 6).</li>
 <li>The current version has no ads and does not use the advertising ID. We never sell or rent any data.</li>
@@ -194,6 +196,7 @@
 <li>Whether “Grid”, “Level” and “Volume keys shoot” are switched on.</li>
 <li>Whether “Remember last camera and ratio” is switched on; while it is on, also the camera and the Shape (the aspect ratio) the camera screen used last (from version 1.0.8). These are not backed up. The switch and what it remembers are not sent, and the app sends no extra usage statistics when it starts on the remembered camera; if you share usage statistics, saving a photo still sends the camera and the Shape used then, as section 4 describes.</li>
 <li>Your answer about sharing usage statistics, and your last three statistics IDs (see section 4). From version 1.0.8, when you answer the notice about usage statistics (the one shown when you first open the app, or the one that opens when you turn sharing on in Settings › Privacy), whichever answer you choose, the app also records the language that notice was shown in (Chinese or English). Closing the notice without answering does not change the existing record. Turning sharing off deletes this recorded language.</li>
+<li>From version 1.0.9, one yes/no record: whether the “Country and age check” made the app skip the usage statistics question at startup (see section 4).</li>
 </ul>
 <p>If you share usage statistics, the items in section 4 include part of this data, such as the setting values when you save to My filters (never the name), whether a free photo was used, and whether Pro was unlocked.</p>
 <p>If Android’s Google backup is on, Android may back up My filters and the free photo counts to your Google Account, so they can be restored on a new phone. Google keeps this backup under your account, and we cannot see it. The app language you choose in Settings › 語言 Language (available on Android 13 and later) or in Android’s settings is kept by Android, not by the app, and Android’s own backup may restore it. The notice language recorded with your answer about usage statistics stays on the phone and is not backed up.</p>
@@ -201,14 +204,15 @@
 <p>“Share filter” turns one filter into a QR code picture. The QR code holds only the filter’s name, the camera it uses, the values you changed and version numbers; for one of My filters, also its filter code (made at random when the filter was created). The app adds no photo, no location and no other personal data to it, but whatever you write in the filter’s name goes in as it is. The picture is made on your phone and is not sent to us. Whether you share it through another app, or keep it in your gallery with “Save picture”, is up to you. Anyone who gets the picture can read what the QR code holds, including the filter’s name.</p>
 
 <h2>4. Usage statistics (your choice)</h2>
-<p>The first time you open the app, if the “Country and age check” below allows it, the app asks whether you want to share usage statistics. The two answers are the same size, and every feature works without sharing. Before you answer, and after you choose “Don't share”, the app sends no usage statistics (for the logs of the purchase feature itself, see section 5; for the check for a new version, see section 6). There is one exception: if you shared usage statistics in a test version from 1.0.0 to 1.0.5 (inclusive), then chose not to share in 1.0.6 or 1.0.7, and sharing is still off the first time you open 1.0.8, then at that first opening Google Analytics may record automatically recorded items (such as an app update) under the old setting before the app applies your choice. We cannot tell whether any of them were sent, or how many. The app then turns collection off, clears the statistics data on your phone and replaces the statistics ID (see “Stopping sharing” below), and nothing more is sent. New installs are not affected. You can change your choice at any time in Settings › Privacy.</p>
+<p>The first time you open the app, if the “Country and age check” below allows it, the app asks whether you want to share usage statistics. The two answers are the same size, and every feature works without sharing. Before you answer, and after you choose “Don't share”, the app sends no usage statistics (for the logs of the purchase feature itself, see section 5; for the check for a new version, see section 6). There is one exception: if you shared usage statistics in a test version from 1.0.0 to 1.0.5 (inclusive), then chose not to share in 1.0.6 or 1.0.7, and sharing is still off the first time you open 1.0.8 or a later version, then at that first opening Google Analytics may record automatically recorded items (such as an app update) under the old setting before the app applies your choice. We cannot tell whether any of them were sent, or how many. The app then turns collection off, clears the statistics data on your phone and replaces the statistics ID (see “Stopping sharing” below), and nothing more is sent. New installs are not affected. You can turn sharing off at any time in Settings › Privacy. When you turn it on there, the app first runs the “Country and age check” below.</p>
 
 <h3>Country and age check (from version 1.0.9)</h3>
-<p>Each time you open the app, it asks Google Play on this phone for the country or region of your Google Play account. If Google Play reports that a law requires it to share users' ages (now Texas in the United States, and also California from January 1, 2027), the app also asks for an age range. When you turn on “Share usage statistics” in Settings › Privacy, the app checks again.</p>
-<p>The app uses this information only on the phone: to decide whether it may ask you, and whether it may send usage statistics, in this run of the app, and to follow those laws. It does not put the country, the age range or the result of the check into Firebase or the usage statistics, and it does not keep them. The app keeps only one yes/no record: that the first screen was not shown because of the check. It clears this record when a later check allows the question.</p>
-<p>In some countries and regions the app asks nobody, and every feature works as usual. Where a law requires Google Play to share ages, only people whom Google Play confirms as adults, and whose accounts are not supervised by a parent, are asked.</p>
-<p>If you chose to share and the check does not allow it this time, the app keeps your choice and sends no new usage statistics until a check allows it. Statistics collected earlier may still be uploaded by Google's library. If the app was allowed to send the previous time it was opened, Google's library may record some of its automatically recorded items before the app turns collection off. We cannot tell how many, or whether they are sent.</p>
-<p>Whatever the check says, turning sharing off works as before: the app stops sending, asks Google to delete the installation ID, and replaces the statistics ID at once.</p>
+<p>Each time the app starts, it asks Google Play on this phone two things: the country or region of your Google Play account (the one Google Play uses for payments, which can differ from where you live), and whether a law that requires Google Play to provide users’ ages, such as the law in Texas in the United States, applies to the account. Google Play decides which accounts this applies to. If Google Play says it applies, the app also asks Google Play for an age range. The app runs this check whether or not you share usage statistics. Returning to the app while it is still running in the background does not run the check again; it runs when the app starts again. The app also checks again when you turn on “Share usage statistics” in Settings › Privacy.</p>
+<p>The app asks you whether to share usage statistics, and sends them, only when your account’s country or region is one where we offer usage statistics and the check allows it. For an account that such a law applies to, the check allows it only when Google Play reports an age range of 18 or older and the account is not supervised by a parent. The age range Google Play reports may be one the account’s user entered, an estimate by Google, or a verified one. When the check does not allow it, or cannot be completed, the app does not ask and sends nothing, and every feature works as usual. If you turn on sharing in Settings › Privacy and the check does not allow it, a line under the switch says why.</p>
+<p>If you have not answered yet, the app waits up to 3 seconds after it starts for the check, showing “Getting ready…”. If the check allows the question within those 3 seconds, the app asks you; otherwise the camera opens, and the app does not ask again until it next starts. If a check at startup clearly does not allow the question, the app keeps one yes/no record of this, and at later starts it no longer waits or asks. It clears this record when any later check allows the question (for example, when you turn on sharing in Settings › Privacy).</p>
+<p>The app uses the result of the check only on your phone, while it is running. It does not put your account’s country or region, the age range, where the age range came from, or the result of the check into the usage statistics or Firebase, and it does not keep them. The only thing it keeps is the yes/no record above.</p>
+<p>If you have chosen to share, the app waits for the check when it starts. Meanwhile, it holds up to 20 of its own recorded items in memory. If the check allows sharing, the app sends them. If the check does not allow it or cannot be completed, the app discards them and pauses collection, and Settings › Privacy says “Usage statistics are paused for this Google Play account.” While collection is paused, the app keeps your choice and your statistics ID and collects no new usage statistics. When a check at a later start allows it, sending resumes. Statistics collected earlier may still be uploaded by Google’s library. If sending was allowed the last time the app ran, Google’s library may also record some of its own automatically recorded items before the pause takes effect. We cannot tell how many, or whether they are sent.</p>
+<p>Whatever the check says, you can turn sharing off at any time in Settings › Privacy, and it works as before (see “Stopping sharing” below): the app stops sending, asks Google to delete the installation ID, and replaces the statistics ID.</p>
 
 <h3>What is sent when you share</h3>
 <ul>
@@ -237,10 +241,10 @@
 
 <h3>How long it is kept</h3>
 <p>Detailed records linked to a statistics ID are kept for 2 months, then Google deletes them automatically. Google runs this deletion about once a month, so records may stay a few weeks longer. Totals without a statistics ID (for example, “500 photos were saved with a camera this month”) are kept while the app is offered.</p>
-<p>The Firebase installation ID is not covered by the 2-month setting. Google keeps it while you share. When you turn sharing off, the app asks Google to delete it, and Google also deletes it automatically after the app on this phone has not used it for about 270 days. Versions 1.0.6 and 1.0.7 could not make this request when you turned sharing off: if you had shared in a test version from 1.0.0 to 1.0.5 (inclusive) and sharing is still off the first time you open 1.0.8, the app asks Google then.</p>
+<p>The Firebase installation ID is not covered by the 2-month setting. Google keeps it while you share. When you turn sharing off, the app asks Google to delete it, and Google also deletes it automatically after the app on this phone has not used it for about 270 days. Versions 1.0.6 and 1.0.7 could not make this request when you turned sharing off: if you had shared in a test version from 1.0.0 to 1.0.5 (inclusive) and sharing is still off the first time you open 1.0.8 or a later version, the app asks Google then.</p>
 
 <h3>Stopping sharing</h3>
-<p>When you turn off “Share usage statistics” in Settings › Privacy, the app stops sending usage statistics and replaces the statistics ID on this phone, so later statistics cannot be joined to earlier ones. A new ID is used if you turn sharing on again. The old IDs (the last three) stay only in the list in Settings › Privacy, so you can ask us to delete their data. They are never used to send data again. Data already sent is deleted as described in “How long it is kept” above, or earlier if you ask. Versions 1.0.6 and 1.0.7 could not replace the ID when you turned sharing off: if you had shared in a test version from 1.0.0 to 1.0.5 (inclusive) and sharing is still off the first time you open 1.0.8, the ID is replaced then (see the exception at the start of this section). If sharing is on again by then, the app keeps using the same ID; to get a new one, turn sharing off and on again in Settings › Privacy.</p>
+<p>When you turn off “Share usage statistics” in Settings › Privacy, the app stops sending usage statistics and replaces the statistics ID on this phone, so later statistics cannot be joined to earlier ones. A new ID is used if you turn sharing on again. The old IDs (the last three) stay only in the list in Settings › Privacy, so you can ask us to delete their data. They are never used to send data again. Data already sent is deleted as described in “How long it is kept” above, or earlier if you ask. Versions 1.0.6 and 1.0.7 could not replace the ID when you turned sharing off: if you had shared in a test version from 1.0.0 to 1.0.5 (inclusive) and sharing is still off the first time you open 1.0.8 or a later version, the ID is replaced then (see the exception at the start of this section). If sharing is on again by then, the app keeps using the same ID; to get a new one, turn sharing off and on again in Settings › Privacy.</p>
 
 <h2>5. Purchases</h2>
 <ul>
@@ -286,7 +290,7 @@
 <p>If you live outside Taiwan, you can make the same requests in the same way, and the law where you live may give you more rights.</p>
 
 <h2>12. Children</h2>
-<p>The app is not made for children under 13. Where a law requires Google Play to share ages, the app asks only people whom Google Play confirms as adults whether they want to share usage statistics (see “Country and age check” in section 4). If you believe a child has sent usage statistics through the app, please email us and we will delete them.</p>
+<p>The app is not made for children under 13. If Google Play reports that a law requiring it to provide users’ ages applies to an account, the app asks whether to share usage statistics only when Google Play reports an age range of 18 or older and the account is not supervised by a parent (see “Country and age check” in section 4). If you believe a child has sent usage statistics through the app, please email us and we will delete them.</p>
 
 <h2>13. Changes to this policy</h2>
 <p>When this policy changes, we update the effective date on this page. If usage statistics are going to include new kinds of data, the app will ask you again and send them only after you agree.</p>
